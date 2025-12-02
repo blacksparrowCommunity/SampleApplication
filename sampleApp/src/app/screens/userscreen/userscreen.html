@@ -1,0 +1,40 @@
+<app-header></app-header>
+<br><br><br><br>
+<div class="border">
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Rec ID</th>
+                <th>Nominee Name</th>
+                <th>Nomination Date</th>
+                <th>Mobile</th>
+                <th>Status</th>
+               
+            </tr>
+        </thead>
+        
+        <tbody>
+            <tr *ngFor="let nomination of paginatedNominations">
+                <td>{{nomination.NominationID}}</td>
+                <td>{{ nomination.FullName }}</td>
+                <td>{{nomination.NominationDate | date: 'yyyy-MM-dd' }}</td>
+                <td>{{nomination.Mobile}}</td>
+                <td>{{nomination.Status}}</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<div class="pagination-controls">
+    <p style="text-align: center; caret-color: transparent">Page {{ currentPage }} of {{ totalPages }}</p>
+    <div class="border" style="border: none; border-radius: 0; box-shadow: none; text-align: center;">
+        <button mat-raised-button (click)="previousPage()" [disabled]="currentPage === 1">
+            Previous
+        </button>
+        
+        <button mat-raised-button (click)="nextPage()" [disabled]="currentPage === totalPages">
+        Next
+        </button>
+
+</div>
+</div>

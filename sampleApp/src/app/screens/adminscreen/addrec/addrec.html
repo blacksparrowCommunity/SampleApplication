@@ -1,0 +1,33 @@
+<div class="my-auto">
+  
+        <div class="form-group col-md-12">
+            <h6 style="text-align: center;">Add Record</h6>
+        </div>
+
+    <hr>
+
+    <mat-dialog-content class="mat-typography" style="z-index: 15;">
+        <div class="form-row">
+            <mat-form-field appearance="fill">
+                <mat-label>First Name</mat-label>
+                <input matInput type="text" placeholder="" [(ngModel)]="nomineeData.firstName">
+            </mat-form-field>
+                        <mat-form-field appearance="fill">
+                <mat-label>Last Name</mat-label>
+                <input matInput type="text" placeholder="" [(ngModel)]="nomineeData.lastName">
+            </mat-form-field>
+            <mat-form-field appearance="fill">
+                <mat-label>Mobile</mat-label>
+                <input matInput type="number" placeholder="" [(ngModel)]="nomineeData.mobile">
+            </mat-form-field>
+            <mat-form-field appearance="fill" style="width: 100%;">
+                <mat-label>Nomination Date</mat-label>
+                <input matInput [matDatepicker]="picker" type="" [(ngModel)]="nomineeData.nominationDate">
+                <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+                <mat-datepicker #picker></mat-datepicker>
+            </mat-form-field>
+            <div class="form-group col-md-3">
+                <button mat-raised-button color="primary" (click)="addNew()">Save</button>
+            </div>
+        </div>
+    </mat-dialog-content>

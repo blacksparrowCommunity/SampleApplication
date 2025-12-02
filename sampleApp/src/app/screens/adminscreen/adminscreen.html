@@ -1,0 +1,65 @@
+
+<app-header></app-header>
+<br><br><br><br>
+<div class="border">
+    <div class="form-row">
+        <div class="form-group col-md-2">
+             <button mat-raised-button matTooltip="Add new nomination" (click)="addnew()">Add Nominee</button>
+        </div>
+         <div class="form-group col-md-2">
+            <button mat-raised-button matTooltip="View Deleted Records" (click)="openDeletedRecs()">View Deleted Records</button>
+        </div>
+        <!-- <div class="form-group col-md-2">
+            <button mat-raised-button matTooltip="Download excel report">Download Excel Report</button>
+        </div> -->
+    </div>
+</div>
+
+<div class="border">
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Rec ID</th>
+                <th>Nominee Name</th>
+                <th>Nomination Date</th>
+                <th>Mobile</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        
+        <tbody>
+            <tr *ngFor="let nomination of paginatedNominations">
+                <td>{{nomination.NominationID}}</td>
+                <td>{{ nomination.FullName }}</td>
+                <td>{{nomination.NominationDate | date: 'yyyy-MM-dd' }}</td>
+                <td>{{nomination.Mobile}}</td>
+                <td>{{nomination.Status}}</td>
+                <td style="text-align: center; vertical-align: middle;">
+                    <div class="example-button-container">
+                        <button mat-fab  matTooltip="Edit" (click)="openEdit(nomination)">
+                            <img src="edit.png" alt="" style="width: 100%; height: 100%; margin: 0;">
+                        </button>
+                        <button mat-fab matTooltip="Delete" (click)="deleteRec(nomination.NominationID)">
+                            <img src="delete.png" alt="" style="width: 100%; height: 100%; margin: 0;">
+                        </button>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<div class="pagination-controls">
+    <p style="text-align: center; caret-color: transparent">Page {{ currentPage }} of {{ totalPages }}</p>
+    <div class="border" style="border: none; border-radius: 0; box-shadow: none; text-align: center;">
+        <button mat-raised-button (click)="previousPage()" [disabled]="currentPage === 1">
+            Previous
+        </button>
+        
+        <button mat-raised-button (click)="nextPage()" [disabled]="currentPage === totalPages">
+        Next
+        </button>
+
+</div>
+</div>

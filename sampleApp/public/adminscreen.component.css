@@ -1,0 +1,263 @@
+::ng-deep ::-webkit-scrollbar {
+  display: none;
+}
+
+.form-group button {
+  height: 50px;
+  font-size: small;
+  margin: 0;
+  margin-left: 5px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  display: inline;
+}
+
+
+.border {
+  position: relative;
+  height: auto;
+  width: 100%; /* Full width */
+  border-radius: 10px;
+  overflow-x: auto;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-weight: 100;
+  font-size: small;
+  box-shadow: 1px 1px 15px rgb(184, 184, 184);
+  padding: 0;
+  padding-bottom: 0;
+  
+  margin-top: 15px;
+  background-color: transparent;
+  
+}
+
+.table {
+  width: 100%;
+  height: 100%;
+  caret-color: transparent;
+  margin-bottom: 0;
+  /* border: 2px solid black; */
+  padding: 16px;
+  background-color: white;
+  
+}
+
+.table th {
+  text-align: center;
+  border: 1px solid transparent;
+  background-color: rgb(0, 39, 79);
+  width: auto;
+  color: white;
+  font-weight: 300;
+  vertical-align: middle;
+  /* border: 1px solid black; */
+}
+
+.table tr {
+  color: black;
+  border: 1px solid transparent;
+  vertical-align: middle;
+  text-align: center;
+  align-items: middle;
+  justify-content: center;
+  /* border: 1px solid black; */
+}
+
+.table td {
+  /* border: 1px solid black; */
+  vertical-align: middle;
+  justify-content: center;
+  max-width: 350px;
+  background-color: transparent;
+  
+  
+}
+
+.pagination-controls {
+  position: relative;
+  display: inline;
+  width: 100%;
+  padding: 16px;
+  
+  
+}
+
+.pagination-controls button {
+  width: 100px;
+  height: 50px;
+  display: inline-block;
+  
+}
+
+.custom-backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+  /* Semi-transparent background */
+}
+
+td .btn {
+  display: inline-block;
+  margin: 10px;
+  position: relative;
+  background-position: center;
+  vertical-align: middle;
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 5px;
+  align-items: center;
+}
+
+::ng-deep .mdc-button{
+  margin: 20px;
+  width: 100px;
+}
+
+@media (max-width: 700px){
+  
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 700px) {
+  .border{
+    width: 100%;
+    /* margin: 15%; */
+    border-radius: 0;
+    margin-top: 40px;
+    display: flex;
+    box-shadow: none;
+    border: none;
+  
+  }
+  .form-group {
+      width: 100%; /* Full width on small screens */
+      margin-bottom: 15px;
+      display: inline-block;
+  }
+
+  ::ng-deep .mdc-button{
+    width: 95% !important
+  }
+
+  .table{
+    margin: 0;
+    width: 100%;
+  }
+
+  .table th, .table td {
+      font-size: 12px;
+
+  }
+
+  ::ng-deep .mat-mdc-form-field-type-mat-select:not(.mat-form-field-disabled) .mat-mdc-text-field-wrapper {
+    height: 45px;
+    padding: 0px 16px;
+    background-color: white;
+    box-shadow: 1px 1px 15px rgb(214, 214, 214);
+    font-size: small;
+    width: 100%;
+    
+  }
+
+  ::ng-deep .mdc-button{
+    margin: 20px;
+  }
+
+  .neonbtn{
+    width: 100px;
+
+  }
+}
+
+
+mat-dialog-content button{
+  border-radius: 5px;
+  box-shadow: 1px 1px 15px rgb(202, 202, 202);
+  width: 150px;
+}
+
+mat-dialog-content button:hover{
+  background-color: rgb(0, 14, 69);
+  color: white;
+  transition: 1s;
+}
+
+::ng-deep .mat-select-search-no-entries-found{
+display: none;
+}
+
+::ng-deep .mat-select-search-clear{
+  display: none;
+}
+
+::ng-deep .mat-mdc-icon-button .mat-icon{
+  display: none;
+}
+
+mat-label{
+  font-size: small;
+}
+
+
+::ng-deep .mat-accent.mat-mdc-fab, .mat-accent.mat-mdc-mini-fab{
+  padding: 5px;
+  margin: 0;
+  margin-left: 5px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  width: 28px;
+  height: 28px;
+  background-color: transparent;
+}
+
+.delete-icon{
+  justify-content: center;
+  margin: 0;
+
+}
+
+::ng-deep .example-button-container{
+  background-color: transparent;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  vertical-align: middle;
+}
+
+
+
+
+::ng-deep .mdc-line-ripple{
+  display: none;
+}
+
+::ng-deep .mat-mdc-form-field-subscript-wrapper{
+  display: none;
+}
+
+mat-form-field{
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+  font-size: small;
+  border-radius: 10px;
+  margin: 0;
+  box-shadow: 1px 1px 2px grey;
+}
+
+.form-group{
+  border-radius: 15px;
+  padding: 0;
+  margin: 15px;
+  display: inline;
+}
+mat-select, mat-label, mat-option {
+  font-size: small;
+  background-color: transparent;
+}
+::ng-deep .mat-mdc-text-field-wrapper{
+  width: 100%;
+  height: 100%;
+    background-color: white !important;
+    border-radius: 10px !important;
+}

@@ -1,0 +1,83 @@
+nav{
+    height: 10%; 
+    /* background-color: rgb(0, 18, 37); */
+    background-color: rgba(0, 15, 33, 0.967);
+    caret-color: transparent;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 15000;
+  }
+
+  nav a{
+    position: fixed;
+  }
+  
+  nav p{
+    color: rgb(243, 243, 243);
+    margin: 15px;
+    font-weight: 300;
+    
+  }
+  
+  nav ul{
+    color: white;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+    position: fixed;
+    float: right;
+    right: 0;
+
+    
+  }
+
+  nav ul li{
+    display: inline-block;
+    text-decoration: none;
+    margin: 5px;
+    padding: 5px;
+    width: 100px;
+    text-align: center;
+    border-radius: 5px;
+    font-size: small;
+  }
+
+  nav ul li:hover{
+    background-color: white;
+    color: black;
+    transition: 1s;
+    cursor: pointer;
+  }
+
+  
+h1 {
+  margin: 15px;
+  font-size: 30px;
+  font-weight: 400;
+  animation: textFadeIn 2s ease-in-out forwards;
+}
+
+
+
+.digital {
+  color: #d24d57;
+  /* Gradient-like effect for 'Digital' */
+  background: linear-gradient(90deg, #d24d57, #00aaff);
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: colorShift 3s infinite alternate ease-in-out;
+  background-clip: text;
+}
+
+
+  @media screen and (max-width: 900px){
+    nav ul{
+        display: none;
+    }
+    nav{
+      width: 100%;
+      position: fixed;
+      scroll-behavior:unset;
+    }
+  }

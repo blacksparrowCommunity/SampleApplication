@@ -1,0 +1,17 @@
+<div class="login-container ">
+<h4>SIGN-IN</h4>
+  <mat-card appearance="outlined" style="box-shadow: 1px 10px 30px grey;">
+    <form (submit)="login(username, password); $event.preventDefault();" class="">
+      <mat-form-field >
+        <mat-label>Username</mat-label>
+        <input matInput placeholder="Username" value="" [(ngModel)]='username' name="username" >
+      </mat-form-field>
+      
+      <mat-form-field>
+        <mat-label>Password</mat-label>
+        <input matInput placeholder="Password" value="" [(ngModel)]='password' name="password">
+      </mat-form-field>
+      <button matButton="" type="submit">Login</button>
+    </form>
+  </mat-card>
+</div>
